@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Vẽ màn hình</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="tools-bar">
+      <form action="" id="form-line">
+        <h2>Vẽ đường thẳng bresenham</h2>
+        x<sub>A</sub>
+        <input
+          type="number"
+          id="xa"
+          name="xa"
+          placeholder="xa"
+          value="0"
+          min="0"
+          max="99"
+        />
+        y<sub>A</sub>
+        <input
+          type="number"
+          id="ya"
+          name="ya"
+          placeholder="ya"
+          value="0"
+          min="0"
+          max="99"
+        /><br />
+        x<sub>B</sub>
+        <input
+          type="number"
+          id="xb"
+          name="xb"
+          placeholder="xb"
+          value="0"
+          min="0"
+          max="99"
+        />
+        y<sub>B</sub>
+        <input
+          type="number"
+          id="yb"
+          name="yb"
+          placeholder="yb"
+          value="0"
+          min="0"
+          max="99"
+        /><br />
+        <button type="submit">Draw</button>
+      </form>
+      <form action="" id="form-circle-bresenham">
+        <h2>Vẽ đường tròn bresenham</h2>
+        x<sub>I</sub>
+        <input
+          type="number"
+          id="xI"
+          name="xI"
+          placeholder="xI"
+          value="0"
+          min="0"
+          max="99"
+        />
+        y<sub>I</sub>
+        <input
+          type="number"
+          id="yI"
+          name="yI"
+          placeholder="yI"
+          value="0"
+          min="0"
+          max="99"
+        /><br />
+        R
+        <input
+          type="number"
+          id="R"
+          name="R"
+          placeholder="R"
+          value="0"
+          min="0"
+        /><br />
+        <button type="submit">Draw</button>
+      </form>
+      <button id="btn-clr">Clear</button>
+    </div>
+    <div id="canvas-container">
+      <div id="viewport-screen"></div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
